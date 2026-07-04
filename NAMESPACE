@@ -1,0 +1,7 @@
+exportPattern("^[[:alpha:]]+")
+import(doParallel)
+import(foreach)
+import(iterators)
+import(parallel)
+importFrom(stats,pnorm)
+importFrom(stats,dist)
